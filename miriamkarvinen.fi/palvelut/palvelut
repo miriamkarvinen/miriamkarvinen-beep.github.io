@@ -1,43 +1,114 @@
 <!DOCTYPE html>
 <html lang="fi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Palvelut – Tmi Miriam Karvinen</title>
-  <link rel="stylesheet" href="../style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sivusto rakenteilla | Tmi Miriam Karvinen</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 560px;
+            width: 100%;
+            border: 2px solid #111111;
+            padding: 48px 36px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #111111;
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+        }
+
+        p {
+            font-size: 1.05rem;
+            color: #333333;
+            margin-bottom: 32px;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 32px 0;
+        }
+
+        .contact {
+            font-size: 0.95rem;
+            color: #111111;
+        }
+
+        .contact strong {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1rem;
+        }
+
+        .contact a {
+            color: #111111;
+            text-decoration: none;
+            border-bottom: 1px solid #111111;
+            padding-bottom: 2px;
+            transition: opacity 0.2s ease;
+        }
+
+        .contact a:hover {
+            opacity: 0.6;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 36px 24px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="../index.html">Etusivu</a>
-      <a href="./">Palvelut</a>
-      <a href="../minusta/">Minusta</a>
-      <a href="../yhteystiedot/">Yhteystiedot</a>
-    </nav>
-  </header>
 
-  <main>
-    <h1>Palvelut – Tmi Miriam Karvinen</h1>
-    <p>Käytännönläheistä tukea yrityksille B2B-markkinoinnissa, myynnin vauhdittamisessa, ICT-asioissa sekä tekstityössä.</p>
+    <main class="container">
+        <div class="badge">Under Construction</div>
+        <h1>Sivusto rakenteilla</h1>
+        <p>Päivitämme verkkosivujamme parhaillaan. Uudistettu sivusto julkaistaan pian.</p>
+        
+        <div class="divider"></div>
+        
+        <div class="contact">
+            <strong>Tmi Miriam Karvinen</strong>
+            <span>Ota yhteyttä: <a href="mailto:tmi.miriam.karvinen@gmail.com">tmi.miriam.karvinen@gmail.com</a></span>
+        </div>
+    </main>
 
-    <section>
-      <h2>B2B-markkinointi, segmentointi ja buukkaus</h2>
-      <p>Asiakassegmentointi, myyntiprojektointi sekä tapaamisten buukkaus ja markkinoinnin tuki selkeästi ja tavoitteellisesti.</p>
-    </section>
-
-    <section>
-      <h2>ICT-tuki, tekstinkäsittely ja käännökset</h2>
-      <p>Käytännön ICT-tuki, tekstien editointi ja muokkaus sekä pienet käännöspalvelut sujuvasti ja luotettavasti.</p>
-    </section>
-
-    <section>
-      <h2>Hinnoittelu ja yhteistyö</h2>
-      <p>Asiantuntijapalvelut tuntityönä 50 €/h tai sopimuksen mukaan. Palvelut saatavilla etänä koko Suomeen sekä paikan päällä Lahden seudulla.</p>
-    </section>
-  </main>
-
-  <footer>
-    <p>© Tmi Miriam Karvinen</p>
-  </footer>
 </body>
 </html>
